@@ -6,25 +6,25 @@ cask "boox-debloat" do
     end
   end
 
-  version "0.9.1"
+  version "0.9.2"
 
   on_macos do
     on_arm do
-      sha256 "393ab48c0700356bb4a37915e3422be588b200704e856a1ed73607707b29eec7"
+      sha256 "f5542a185b17b91c648cd7c90b8c42859dc9cbeeaf318bd6131fffb340ca2766"
       url "https://github.com/RodrickRK/boox-debloat/releases/download/v#{version}/boox-debloat_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b8633ba348eeb678bb19f85f39fa0e338a68139a076fbd89f6bca17fbb067a38"
+      sha256 "1ad38e937b8100a3b60410c08d7e177bf5a6f5d7f01178bc7bd6ed16c08e490e"
       url "https://github.com/RodrickRK/boox-debloat/releases/download/v#{version}/boox-debloat_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f72e866f0b5708b0c82038905dfb8b3560f06fb924e1585c69256d5968251fea"
+      sha256 "269496db43f32eb86a791e8cb81096c065149b591ac83a77a32124e27aa1f6ce"
       url "https://github.com/RodrickRK/boox-debloat/releases/download/v#{version}/boox-debloat_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f942a67c67f8f61a0863ef800d24bf84bd1bf85ad23062be7f67f3c22c4d6366"
+      sha256 "4b623545b2c515810600adf815219b496d00147df884e78fdbb129818afbd2b5"
       url "https://github.com/RodrickRK/boox-debloat/releases/download/v#{version}/boox-debloat_#{version}_linux_amd64.tar.gz"
     end
   end
